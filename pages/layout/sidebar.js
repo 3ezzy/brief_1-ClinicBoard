@@ -4,7 +4,7 @@ const Sidebar = () => {
     sidebar.innerHTML = `
         <div class="user-info">
             <div class="user-avatar" style="margin: 0 auto 10px;"></div>
-            <h3>Mostafa Rhazlani</h3>
+            <h3>Mehdi kml</h3>
             <p>Doctor</p>
         </div>
         <div class="nav-menu">
