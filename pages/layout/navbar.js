@@ -4,7 +4,7 @@ const Navbar = () => {
     navbar.className = 'navbar';
     navbar.innerHTML = `
         <div class="user-info-nav">
-            <h3>Mostafa Rhazlani</h3>
+            <h3>Mehdi kml</h3>
             <div class="user-avatar"></div>
         </div>
     `
