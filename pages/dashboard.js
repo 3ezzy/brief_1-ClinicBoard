@@ -11,7 +11,7 @@ export default function Dashboard() {
                 <div class="welcome">
                     <div>
                         <p>Welcome back</p>
-                        <h2>DR. Mostafa Rhazlani</h2>
+                        <h2>DR. Mehdi kml </h2>
                     </div>
                     <div class="stats">
                         <div class="stat-box appointments">
@@ -50,8 +50,7 @@ export default function Dashboard() {
                 <div class="right">
                     <div class="card profile">
                         <div class="avatar"></div>
-                            <h3>DR. Mostafa Rhazlani</h3>
-                            <p>him / her Post</p>
+                            <h3>DR. Mehdi kml</h3>
                         <div class="patients-limit">
                             <p><strong>120 Patients</strong></p>
                             <p>200 Patients Limit</p>
